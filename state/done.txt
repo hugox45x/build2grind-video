@@ -8,3 +8,8 @@
 6b196925ef9a69232dc1bad9 1 000 € à 18 ans = 24 000 € à 65 ans (publié le 2026-12-25)
 6b19692bbd9c1ce8ba8fe889 Millionnaire avec 264 €/mois (publié le 2026-12-26)
 6b196930ef9a69232dc1bb2e La légende de l'échiquier (publié le 2026-12-27)
+6b196935782e988b0d639ac9 Épargne 10 % de ta paie (programmé le 2026-12-28)
+6b310c316005c1fcd76c37d8 Ta prime de fin d'année (programmé le 2026-12-30)
+6b310c36261a3afe1d3834b3 Le défi des 52 semaines (programmé le 2027-01-01)
+6b310c3d2fef7e93874789fb 2 soirs de baby-sitting (programmé le 2027-01-02)
+6b310c42261a3afe1d3834bb 5 € par jour (programmé le 2027-01-03)
